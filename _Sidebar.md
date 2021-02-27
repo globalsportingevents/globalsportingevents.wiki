@@ -8,8 +8,7 @@ ____________________
 
 ***
 ### Storytelling
-####
-[Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+####Ideation
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
