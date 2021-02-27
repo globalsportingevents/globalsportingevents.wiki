@@ -1,4 +1,4 @@
-#### [Introduction](link)
+#### [Introduction](https://github.com/globalsportingevents/globalsportingevents.github.io/wiki/Introduction)
 ____________________
 ### Sport and Culture
 #### [Project Example - Taking a knee](link)
