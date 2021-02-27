@@ -16,7 +16,7 @@ ____________________
 #### Audience Testing and Feedback
 
 ***
-### [Collaboration] (https://github.com/globalsportingevents/globalsportingevents.github.io/wiki/Collaboration)
+### [Collaboration](https://github.com/globalsportingevents/globalsportingevents.github.io/wiki/Collaboration)
 #### Project Diary
 #### Meeting Notes
 #### Group Charter
