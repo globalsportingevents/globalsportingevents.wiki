@@ -19,6 +19,8 @@ In this controversy, the important perspectives surround the influence of mega s
 
 Other perspectives such as **corruption** and **human rights violations** look at what is behind the stage. Migrant workers are deceived, unpaid, and ill-treated during their employment in Qatar. The abuse of those workers involves a chain of actions and an entirely failed protection system. Again, we are looking at the "cost" of hosting mega-events.
 
+
+
 ![image](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/6512058-3x2-940x627.jpg)
 
 ##### Qatar migrant workers accommodation (ABC news) 15 Jul 2015
