@@ -16,7 +16,7 @@ ____________________
 
 ***
 ### Collaboration
-#### Project Diary
+#### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
 #### Meeting Notes
 #### Group Charter
 
