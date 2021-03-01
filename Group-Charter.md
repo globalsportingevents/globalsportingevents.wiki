@@ -4,7 +4,7 @@
 Our team's objective is to work efficiently and creatively together. We want to execute this project well so that we create something that we are all proud of and happy to present. 
 
 ### Individual Goals and Strengths:
-
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-01%20at%204.46.52%20PM.png)
 ### Communication Norms:
 * We will be communicating mostly through GroupMe. 
 * All of our used resources and documents are put into a shared Google Drive folder that we all have access to. 
