@@ -2,13 +2,23 @@
 ### Different Sides of the Controversy
 -People wants to reconsider the location for the 2022 World Cup:
 
-The future sporting event is now considered a human rights tragedy due to the hosting country's mistreatment of its migrant workers. For many, to host a mega-event like FIFA is a chance earned by countries with a background in protecting human rights and an established international image. Continue to host the World Cup in Qatar would contradict such ideals. Former FIFA president Sepp Blatter once suggested in an interview with German publication Sport Bild that the 2022 FIFA World Cup should be moved to the United States and other "well-developed" countries. Also, many would argue that letting Qatar host such a mega event is an indirect cause of foreign labor abuses, as the event creates such a large demand for labor that the country could simply not withstand.
+The future sporting event is now considered a human rights tragedy due to the hosting country's mistreatment of its migrant workers. For many, to host a mega-event like FIFA is a chance earned by countries with a background in protecting human rights and an established international image. Continue to host the World Cup in Qatar would contradict such ideals. Former FIFA president Sepp Blatter once suggested in an interview with German publication Sport Bild that the 2022 FIFA World Cup should be moved to the United States and other "well-developed" countries. Also, many would argue that letting Qatar host such a mega event is an indirect cause of foreign labor abuses, as the event creates such a large demand for labor that the country could not withstand.
 
 -People see the World Cup as a chance:
 
-In Recent Years, FIFA may award a country the hosting right of the World Cup with the consideration that the event would bring development.  According to Qatar’s World Cup chief, Hassan al Thawadi, the World Cup is "a Catalyst to positive initiatives." Instead of creating problems, mega events are opt to shed light upon pre-existing problems and bring reformation to the countries policies.
+In Recent Years, FIFA may award a country the hosting right of the World Cup with the consideration that the event would bring development.  According to Qatar’s World Cup chief, Hassan al Thawadi, the World Cup is "a Catalyst to positive initiatives." Instead of creating problems, mega-events are opted to shed light upon pre-existing problems and bring reformation to the country's policies.
 
-![Image]()
+![Image](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/usw2exhtvwobsj6efn2j.jpg)
+##### FIFA and Qatar sign award agreement
 
+### Perspectives
+
+In this controversy, the important perspectives surrounds the influence of mega sporting event. Culturally speaking, sport gathers the world together, create a chance for dialogue, and disperse prejudices. That's why mega events such as the World Cup enjoy such high reputation and considered as an award for a nation. However, since people put so much political importance on the event, critics suggests that sports has lost its original meaning. 
+
+**The burden** such the FIFA world cup would bring to a small nation like Qatar is worrisome. Large amount of resource is required for a nation to showcase its bright side and promote its government's agenda. Development that is too speedy would undoubtfully come at a cost. 
+
+Other perspectives such as **corruption** and **human rights violations** looks at what is behind the stage. Migrant workers are deceived, unpaid, and ill-treated during their employment at Qatar. The abuse of those workers involves a chain of actions and an entirely failed protection system. Again, we are looking at the "cost" of hosting mega events.
+
+![image]()
 
 
