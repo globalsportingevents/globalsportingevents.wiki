@@ -12,7 +12,6 @@ ____________________
 ***
 ### Storytelling
 #### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
-#### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
 #### [Pre-visualisations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
 
 ***
@@ -20,6 +19,7 @@ ____________________
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
 #### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
 #### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
+#### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
 
 ***
 #### Product Handover Notes
