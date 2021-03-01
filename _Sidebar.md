@@ -12,7 +12,7 @@ ____________________
 ***
 ### Storytelling
 #### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
-#### [Pre-visualisations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
+#### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
 
 ***
 ### Collaboration
