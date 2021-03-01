@@ -12,8 +12,8 @@ Our team's objective is to work efficiently and creatively together. We want to 
 ### Deliverables and Deadlines:
 * For Staging Post #1 we had 3 zoom meetings outside of class: 
 1. Friday, 02/26/21, 9PM (GMT+8)
-2. Saturday, 02/27/21, 10PM (GMT +8)
-3. Monday, 03/01/21, 4:30PM (GMT +8)
+2. Saturday, 02/27/21, 10PM (GMT+8)
+3. Monday, 03/01/21, 4:30PM (GMT+8)
 * We plan to schedule further meetings for future projects through our GroupMe. 
 
 ### Reporting Plan/ Trouble-Shooting Guidelines:
