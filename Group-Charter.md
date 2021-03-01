@@ -35,6 +35,12 @@ How will you handle responding to a peer whose work you deem is poor quality?
 How will you resolve conflicts in your team?
 * If there happens to be any conflict within our group, we would definitely have a quick meeting to resolve it as soon as possible. Talking it out would be the best resolution. 
 
+### Resources:
+* We will continue to reference our shared Google Drive folder that contains all the documents that we have used so far, including ones that we completed as exercises during class. 
+* We will also be referencing the canvas site for any upcoming assignments for our project, as well as to view rubrics. 
+* Our Github repository will also be useful because we will have to continuously edit and add new information. 
+ 
+
 
 
 
