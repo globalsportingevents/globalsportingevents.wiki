@@ -23,6 +23,6 @@ Other perspectives such as **corruption** and **human rights violations** look a
 
 ##### Qatar migrant workers accommodation (ABC news) 15 Jul 2015
 
-###references
+### references
 1. Bonn, Kyle. “Blatter Suggests 2022 World Cup Could Be Moved to U.S., Other Countries.” ProSoccerTalk | NBC Sports, 15 Apr. 2020, soccer.nbcsports.com/2020/04/15/blatter-suggests-2022-world-cup-could-be-moved-to-us-other-countries.
 2. Ganji, Sarath K. "Leveraging the World Cup: Mega sporting events, human rights risk, and worker welfare reform in Qatar." Journal on Migration and Human Security 4.4 (2016): 221-259.
