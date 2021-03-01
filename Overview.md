@@ -6,3 +6,6 @@ Guardian headline on the deaths of migrant workers incurred while preparing for 
 This runs contrary to the purported aims introducing human rights reform in the host countries alongside the promotion of football. Yet, it is also true that global sporting events can improve the country’s economy through tourism as well as boost the host country’s “reputation, soft power, branding and national security”. However, it is questionable if such benefits truly transfer to the middle and lower class workers or if the financial and diplomatic benefits from such events disproportionately benefit the those who are already well off.
 
 Hence, should sporting mega-events, like the World Cup, continue to be held in a diversity of nations for their potential to drive certain social change? Or is the potential for social change outweighed by the exacerbation of existing human rights issues?
+
+Citations:
+Pattisson, Pete, and Niamh McIntyre. “Revealed: 6,500 Migrant Workers Have Died in Qatar as It Gears up for World Cup.” The Guardian, Guardian News and Media, 23 Feb. 2021, www.theguardian.com/global-development/2021/feb/23/revealed-migrant-worker-deaths-qatar-fifa-world-cup-2022. 
