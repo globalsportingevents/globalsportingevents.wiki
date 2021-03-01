@@ -16,7 +16,9 @@ i.e. We can look into the kafala system; this potentially creates a clash betwee
 * Completed the set-up of the Github webpage
 * Make sure to complete each task before our next meeting on Monday, 4:00 PM (GMT +8). 
 
-
+### 03/01/21 4:30 PM (GMT+8) Meeting Notes:
+* Make sure to fully complete your designated tasks by the deadline, which is Tuesday before class. 
+* Also make sure to upload everything on canvas as well as the separate elevator pitch. 
 
 
  
