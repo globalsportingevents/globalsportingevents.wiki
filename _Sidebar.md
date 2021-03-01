@@ -4,7 +4,7 @@ ____________________
 
 
 ***
-### Perspective Taking
+### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
 
 ***
 ### Storytelling
