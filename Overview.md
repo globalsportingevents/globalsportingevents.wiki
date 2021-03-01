@@ -3,7 +3,7 @@ On the surface, global sporting events seem to be a major happening only in the 
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/headline1.png)
 Guardian headline on the deaths of migrant workers incurred while preparing for the 2022 World Cup
 
-This runs contrary to the purported aims introducing human rights reform in the host countries alongside the promotion of football. Yet, it is also true that global sporting events can improve the country’s economy through tourism as well as boost the host country’s “reputation, soft power, branding and national security”. However, it is questionable if such benefits truly transfer to the middle and lower class workers or if the financial and diplomatic benefits from such events disproportionately benefit the those who are already well off.
+This runs contrary to the purported aims introducing human rights reform in the host countries alongside the promotion of football. Yet, it is also true that global sporting events can improve the country’s economy through tourism as well as boost the host country’s “reputation, soft power, branding and national security”.
 
 Hence, should sporting mega-events, like the World Cup, continue to be held in a diversity of nations for their potential to drive certain social change? Or is the potential for social change outweighed by the exacerbation of existing human rights issues?
 
