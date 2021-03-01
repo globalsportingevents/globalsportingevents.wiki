@@ -9,7 +9,7 @@ The future sporting event is now considered a human rights tragedy due to the ho
 In Recent Years, FIFA may award a country the hosting right of the World Cup with the consideration that the event would bring development.  According to Qatar’s World Cup chief, Hassan al Thawadi, the World Cup is "a Catalyst to positive initiatives." Instead of creating problems, mega-events are opted to shed light upon pre-existing problems and bring reformation to the country's policies.
 
 ![Image](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/usw2exhtvwobsj6efn2j.jpg)
-##### FIFA and Qatar sign award agreement
+##### FIFA and Qatar sign award agreement (FIFA.com)16 Dec 201
 
 ### Perspectives
 
