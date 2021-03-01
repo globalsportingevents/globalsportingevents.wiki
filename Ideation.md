@@ -4,6 +4,6 @@ We hope that the readers of the story or the viewers of the VR could resonate wi
 
 We chose this story because this was the most direct angle to see how the workers were mistreated during the construction of Qatar, which could directly show the angle of human rights issues in this project. For example, if we chose to tell the story from the perspective from the perspectives of the stakeholders, it might be less effective since the viewers could not directly experience in which situation the migrant workers work and live in Qatar. 
 
-Besides, this story chose the counter-narrative. Thus, it could provide the viewers with new perspectives behind the 2022 Qatar FIFA World Cup. 
+Besides, this story chose the counter-narrative. Thus, it could provide the viewers with new perspectives behind the 2022 Qatar FIFA World Cup. Not only to the citizens in Qatar, but also to the foreign visitors of the Qatar 2022 World Cup, such perspective from the migrant workers would not be the dominant culture to them. 
 
-We have created some images and a prototype for our story to make it visualize. For more information, please check Pre-visualisations and Prototypes part.
+We have created some images and a prototype for our story to make it visualize. For more information, please check the Pre-visualisations and Prototypes part.
