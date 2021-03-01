@@ -9,7 +9,7 @@ ____________________
 ***
 ### Storytelling
 #### Ideation
-#### Elevator Pitch
+#### [Elevator Pitch] (https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
 #### Design Process
 #### [Pre-visualisations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
 #### Audience Testing and Feedback
