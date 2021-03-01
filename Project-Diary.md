@@ -1,6 +1,5 @@
 **Project Diary**
-
-# 02/14/21: Brainstorming Process Begins 
+## 02/14/21: Brainstorming Process Begins 
 * We took a variety of resources that circle around the issue of human rights violations when it comes to building large-scale venues for specific global sporting events. We were able to split up the readings evenly between our members, and devise a basic idea for the content of our story (focusing on migrant workers/tourists).
 
 ## 02/26/21: Continuation on Staging Post 1
@@ -12,5 +11,6 @@ Staging Post #1:
 3. Sijia was assigned to complete the Storytelling section.
 4. Annie was assigned to complete the Collaboration section as well as the Elevator Pitch. 
 
-### 
+### 02/27/21: Creating our Webpage 
+* Our team came together for a second time to settle any questions there may have been about their assigned tasks, regarding specific information as well as using Github. Luckily, we were able to successfully complete the beginning few stages of our Github webpage. Before the meeting was over, we all made sure to remind each other to continue to complete each task we were assigned for the staging post and to upload it onto our Github wiki page. 
 
