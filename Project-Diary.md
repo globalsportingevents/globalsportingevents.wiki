@@ -14,3 +14,6 @@ Staging Post #1:
 ### 02/27/21: Creating our Webpage 
 * Our team came together for a second time to settle any questions there may have been about their assigned tasks, regarding specific information as well as using Github. Luckily, we were able to successfully complete the beginning few stages of our Github webpage. Before the meeting was over, we all made sure to remind each other to continue to complete each task we were assigned for the staging post and to upload it onto our Github wiki page. 
 
+### 03/01/21: Finalizing our work 
+* During this meeting, we made sure to finalize most of our work on Github and make sure that everything was linked properly. We also proofread each other's work to make sure there were no grammatical errors within the text. 
+
