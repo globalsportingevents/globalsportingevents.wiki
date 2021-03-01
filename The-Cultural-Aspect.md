@@ -4,6 +4,4 @@ The kafala system is a legal framework that grants a local employer the right to
 
 The system originated due to a demand for cheap labor in the Gulf Regions. However, the rights it grants employers have been used to exploit workers, restricting their movement into and out of the country, withholding remuneration and denying them the right to switch jobs.
 
-“
-I normally send the money home to my family [near Kathmandu]. My mom is sick, she needs heart surgery. She has not been to the doctor in months because we can’t afford it. I’m worried she is going to die. There’s nothing I can do. I’m powerless.
-”
+> I normally send the money home to my family [near Kathmandu]. My mom is sick, she needs heart surgery. She has not been to the doctor in months because we can’t afford it. I’m worried she is going to die. There’s nothing I can do. I’m powerless.
