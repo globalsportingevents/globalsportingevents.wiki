@@ -1,4 +1,4 @@
-###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki)
+###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki/Introduction)
 ____________________
 ### Sport and Culture
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
