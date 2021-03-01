@@ -19,14 +19,19 @@ Our team's objective is to work efficiently and creatively together. We want to 
 ### Reporting Plan/ Trouble-Shooting Guidelines:
 What are your expectations for attendance and timeliness to team meetings?  
 * Everyone is expected to attend our zoom meetings on time so that we get the most out of the limited time we have together as a group. 
+
 How will you manage a team member not attending a meeting or coming late to a meeting?
 * If a team member were to attend a meeting late, we would send them a reminder through our GroupMe chat/email them about the meeting. If they miss the meeting completely, we would send them a quick reminder of what they are expected to complete before our next meeting. 
+
 How will you manage late work? 
 * We don’t expect our group to have any late work, but in the instance that we do we will make sure to have an emergency meeting to complete anything that wasn’t done on time.
+
 How will you ensure that poor quality work is not turned in by your team? 
 * We will ensure that poor quality work is not turned in by several proof-reading sessions, where each team member will look over each other's work and double check it.
+
 How will you handle responding to a peer whose work you deem is poor quality?
 * If a team member’s work is deemed as poor quality, we will make sure to double check it and offer any suggestions that could improve their work. 
+
 How will you resolve conflicts in your team?
 * If there happens to be any conflict within our group, we would definitely have a quick meeting to resolve it as soon as possible. Talking it out would be the best resolution. 
 
