@@ -14,7 +14,6 @@ ____________________
 #### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
 #### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
 #### [Pre-visualisations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
-#### Audience Testing and Feedback
 
 ***
 ### Collaboration
