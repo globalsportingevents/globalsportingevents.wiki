@@ -18,7 +18,7 @@ ____________________
 ### Collaboration
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
 #### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
-#### Group Charter
+#### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
 
 ***
 #### Product Handover Notes
