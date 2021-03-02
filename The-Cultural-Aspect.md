@@ -17,7 +17,7 @@ Video: [Qatar: Inhumane conditions of Migrant workers](https://www.youtube.com/w
 
 Clearly, the system has strayed from the original concept of kafala. A key element of the concept of kafala is that the guarantor expects no benefits from taking responsibility for the guarantee. However, in the context of foreign labor, the employer, who acts as the guarantor, provides sponsorship in exchange for benefits in the form of contractual work provided by the foreign worker. This means the relationship between the employer and the foreign worker has additional elements of a business transaction. Furthermore, the employer is also not fully responsible for the foreign worker. Although the employer is responsible for sponsoring work visas and residency permits, the foreign worker is penalized in the event that the residency permit is not renewed, with the employer taking no responsibility.
 
-![](https://www.pd.co.ke/wp-content/uploads/2020/09/Migrant-domestic-workers-in-Lebanon-768x480.gif)
+![](https://www.pd.co.ke/wp-content/uploads/2020/09/Migrant-domestic-workers-in-Lebanon-768x480.gif)  
 Image from: [TRT World](https://www.trtworld.com/magazine/lebanon-s-kafala-system-enables-brutality-against-black-and-brown-workers-37628)
 
 Nonetheless, the kafala system is something that is deeply entrenched in Qatari tradition and culture. The controversy around the system reveals that labor and immigration policies in Qatar are still very much based on traditional systems. The introduction of the Western culture of labor rights conflicts with a traditional system that has existed for decades in Qatar.
