@@ -8,7 +8,7 @@ Didn't we get breaks? The simple answer is no. There was no time for pause for b
 
 I used to think that working hard meant higher wages and more money. But after working here, we couldn’t get enough to pay for the debt that we used to come here in the first place. Low wages made my family’s financial situation even worse. Some of the workers complained in an effort to create change, but the industry didn't seem to care. All they cared about was their image and country's pride. They wanted to show the world that their country was worthy of hosting such an event at the expense of the blood, sweat, and tears of people that needed help the most. 
 
-Although I had lived and worked here for such a long time, I still could not find my belonging in this place. I did not belong here. 
+Although I had lived and worked here for such a long time, I still could not find my sense of belonging in this place. I did not belong here. 
 
 **Pre-visualizations:**
 These pictures were drawn by ourselves.
