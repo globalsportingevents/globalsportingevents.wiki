@@ -22,6 +22,6 @@ Image from: [TRT World](https://www.trtworld.com/magazine/lebanon-s-kafala-syste
 
 Nonetheless, the kafala system is something that is deeply entrenched in Qatari tradition and culture. The controversy around the system reveals that labor and immigration policies in Qatar are still very much based on traditional systems. The introduction of the Western culture of labor rights conflicts with a traditional system that has existed for decades in Qatar.
 
-Citations:  
+### References  
 Jureidini, Ray, and Said Fares Hassan. “The Islamic Principle of Kafala as Applied to Migrant Workers: Traditional Continuity and Reform.” Migration and Islamic Ethics, 2019, pp. 92–109., doi:10.1163/9789004417342_007.    
 “Reform the Kafala System.” Migrant-Rights.org, www.migrant-rights.org/campaign/end-the-kafala-system/. 
