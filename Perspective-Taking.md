@@ -15,7 +15,7 @@ In Recent Years, FIFA may award a country the hosting right of the World Cup wit
 
 In this controversy, the important perspectives surround the influence of mega sporting events. Culturally speaking, sport gathers the world together, creates a chance for dialogue, and disperse prejudices. That's why mega-events such as the World Cup enjoy such a high reputation and considered an award for a nation. However, since people put so much political importance on the event, critics suggest that sports have lost their original meaning. 
 
-**The burden** such the FIFA world cup would bring to a small nation like Qatar is worrisome. A large amount of resources is required for a nation to showcase its bright side and promote its government's agenda. Development that is too speedy would undoubtfully come at a cost. 
+The burden such the FIFA world cup would bring to a small nation like Qatar is worrisome. A large amount of resources is required for a nation to showcase its bright side and promote its government's agenda. Development that is too speedy would undoubtfully come at a cost. 
 
 Other perspectives such as **corruption** and **human rights violations** look at what is behind the stage. Migrant workers are deceived, unpaid, and ill-treated during their employment in Qatar. The abuse of those workers involves a chain of actions and an entirely failed protection system. Again, we are looking at the "cost" of hosting mega-events.
 
