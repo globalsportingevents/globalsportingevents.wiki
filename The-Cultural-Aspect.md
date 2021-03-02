@@ -6,10 +6,12 @@ The system originated due to the expansion of the oil industry in the Gulf Regio
 However, the excessive control that the _kafala_ system afforded the employers gave rise to room for abuse and exploitation. As the migrant workers depend on their employer to renew their work visa and residency status, the workers may not leave the country, resign or change jobs without permission from the employer. Employers have abused this power by confiscating legal documentation, providing overcrowded accommodations and deceiving workers into sign contracts consenting to poor wages and working conditions. Moreover, they also pass on the recruitment fees to the workers, indebting them. Following that, they may also withhold remuneration in the name of paying off the debt.
 
 > I normally send the money home to my family [near Kathmandu]. My mom is sick, she needs heart surgery. She has not been to the doctor in months because we can’t afford it. I’m worried she is going to die. There’s nothing I can do. I’m powerless.  
+
 Quote from [The Media Line](https://themedialine.org/by-region/foreign-policy-is-the-real-reason-qatar-is-hosting-fifas-world-cup/): 21-year-old man from Nepal who went unpaid for months
 
 > The place was rundown, with no beds, only used mattresses and soiled duvets which harbored an insect colony.  
-Quote from [Human Rights Watch](https://www.hrw.org/news/2020/08/24/i-came-work-qatar-pursue-my-dreams-my-life-nightmare): The experience of a Kenyan migrant worker  
+
+Quote from [Human Rights Watch](http://www.ipsnews.net/2020/08/came-work-qatar-pursue-dreams-life-nightmare/): The experience of a Kenyan migrant worker  
 
 Video: [Qatar: Inhumane conditions of Migrant workers](https://www.youtube.com/watch?v=u0D9-CrYRXM)
 
@@ -21,5 +23,7 @@ Image from: [TRT World](https://www.trtworld.com/magazine/lebanon-s-kafala-syste
 Nonetheless, the _kafala_ system is something that is deeply entrenched in Qatari tradition and culture. The controversy around the system reveals that labor and immigration policies in Qatar are still very much based on traditional systems. The introduction of the Western culture of labor rights clashes with a traditional system entwined in Qatari culture, creating conflict and controversy.
 
 ### References  
-Jureidini, Ray, and Said Fares Hassan. “The Islamic Principle of Kafala as Applied to Migrant Workers: Traditional Continuity and Reform.” Migration and Islamic Ethics, 2019, pp. 92–109., doi:10.1163/9789004417342_007.    
+Jureidini, Ray, and Sa1. id Fares 1. Hassan. “The Islamic Principle of Kafala as Applied to Migrant Workers: Traditional Continuity and Reform.” Migration and Islamic Ethics, 2019, pp. 92–109., doi:10.1163/9789004417342_007.    
 “Reform the Kafala System.” Migrant-Rights.org, www.migrant-rights.org/campaign/end-the-kafala-system/. 
+Kavaler, Tara. “Foreign Policy Is the Real Reason Qatar Is Hosting FIFA's World Cup.” The Media Line, 24 Dec. 2020, themedialine.org/by-region/foreign-policy-is-the-real-reason-qatar-is-hosting-fifas-world-cup/.  
+“I Came to Work in Qatar to Pursue My Dreams, But My Life Is a Nightmare.” Inter Press Service, 21 Aug. 2020, www.ipsnews.net/2020/08/came-work-qatar-pursue-dreams-life-nightmare/. 
