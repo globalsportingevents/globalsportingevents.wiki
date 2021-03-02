@@ -16,7 +16,7 @@ These pictures were drawn by ourselves.
 
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/pre-visualization-2.jpg)
 
-Some pictures from the Internet:
+Some pictures from the Internet:  
 ![](https://www.constructionweekonline.com/public/styles/full_img/public/images/2018/07/28/khalifa-stadium-courtesy-sdcl.GIF?itok=SGg_nS4O)
 
 Image from: https://www.constructionweekonline.com/article-39147-sc-chief-qatar-2022-fifa-stadiums-to-cost-10bn
