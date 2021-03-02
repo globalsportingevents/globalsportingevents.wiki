@@ -16,11 +16,11 @@ These pictures were drawn by ourselves.
 
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/pre-visualization-2.jpg)
 
-Some pictures derived from the Internet:
+Some pictures from the Internet:
 ![](https://www.constructionweekonline.com/public/styles/full_img/public/images/2018/07/28/khalifa-stadium-courtesy-sdcl.GIF?itok=SGg_nS4O)
 
-derived from:https://www.constructionweekonline.com/article-39147-sc-chief-qatar-2022-fifa-stadiums-to-cost-10bn
+Image from: https://www.constructionweekonline.com/article-39147-sc-chief-qatar-2022-fifa-stadiums-to-cost-10bn
 
 ![](http://www.hit-consultants.com/wp-content/uploads/2018/04/al_bayt_stadium034.jpg)
 
-derived from:https://www.hit-consultants.com/portfolio-items/al-bayt-stadium-al-khor/?portfolioCats=58
+Image from: https://www.hit-consultants.com/portfolio-items/al-bayt-stadium-al-khor/?portfolioCats=58
