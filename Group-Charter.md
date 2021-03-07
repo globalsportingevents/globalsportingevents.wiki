@@ -42,21 +42,26 @@ How will you resolve conflicts in your team?
 * Our Github repository will also be useful because we will have to continuously edit and add new information. 
  
 ### Team Debrief:
-##What went well? (keep doing)
+#### What went well? (keep doing)
 Where is there agreement on what went well? 
 * We communicated well as a team. 
+
 What will your team continue to do to ensure that the positives from staging post #1 carry-over to staging post #2 and forward?
 * We will continue to use our GroupMe as a means of communication and have meetings outside of class to debrief and proofread. 
-What was the strength of the team writing approach for staging post #1?
-We used the divide and conquer approach. This was beneficial as this allowed for more flexibility when each of us worked on the staging posts.
-How does this influence the team’s approach to staging post #2? 
-Since our approach for staging post #1 was pretty successful, we will use this approach to efficiently complete staging post #2 as well. 
-What was the strength of the team charter? 
-The charter was detailed and clear, so it kept our members accountable with our work.
-How can the team charter be used positively in the team’s approach to staging post #2 and forward? 
-We could follow the team charter more closely in the Troubleshooting section. In particular, we should set earlier deadlines so we can finish our work and still have time for proof-reading one another’s work, ensuring that each of the parts flow well.
 
-What didn’t go well? (stop doing)
+What was the strength of the team writing approach for staging post #1?
+* We used the divide and conquer approach. This was beneficial as this allowed for more flexibility when each of us worked on the staging posts.
+
+How does this influence the team’s approach to staging post #2? 
+* Since our approach for staging post #1 was pretty successful, we will use this approach to efficiently complete staging post #2 as well. 
+
+What was the strength of the team charter? 
+* The charter was detailed and clear, so it kept our members accountable with our work.
+
+How can the team charter be used positively in the team’s approach to staging post #2 and forward? 
+* We could follow the team charter more closely in the Troubleshooting section. In particular, we should set earlier deadlines so we can finish our work and still have time for proof-reading one another’s work, ensuring that each of the parts flow well.
+
+#### What didn’t go well? (stop doing)
 Where is there agreement on what the biggest roadblocks came from?
 The biggest roadblock was regarding the technology we were required to use, i.e. Github wiki.
 What went wrong that caught the team off guard?
