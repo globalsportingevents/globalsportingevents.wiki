@@ -107,5 +107,8 @@ What’s the team’s biggest uncertainty about what’s happening in the class?
 #### SWOT Analysis:
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.10.07%20PM.png)
 
-
+### The Various Roles of Team Members 
+1. All members are expected to complete their portion of each assignment before the desired deadline. 
+2. All members are expected to attend any out-of-class zoom meetings, preparing for discussion and proof-reading in advance.
+3. If a member is unable to attend a meeting, they are expected to notify the group in advance through the GroupMe.
 
