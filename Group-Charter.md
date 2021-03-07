@@ -10,7 +10,8 @@ Our team's objective is to work efficiently and creatively together. We want to 
 * All of our used resources and documents are put into a shared Google Drive folder that we all have access to. 
  
 ### Deliverables and Deadlines:
-![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.34.11%20PM.png)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.36.52%20PM.png)
+* Please refer to the Project Diary for our specific roles. 
 * For Staging Post #1 we had 3 zoom meetings outside of class: 
 1. Friday, 02/26/21, 9PM (GMT+8)
 2. Saturday, 02/27/21, 10PM (GMT+8)
