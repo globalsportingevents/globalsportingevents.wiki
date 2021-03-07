@@ -104,7 +104,7 @@ What did the team discover this round that you’re still wondering about?
 What’s the team’s biggest uncertainty about what’s happening in the class?
 * What will our final product look like?
 
-### SWOT Analysis:
+#### SWOT Analysis:
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.10.07%20PM.png)
 
 
