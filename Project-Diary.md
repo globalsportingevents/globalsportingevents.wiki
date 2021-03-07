@@ -17,3 +17,5 @@ Staging Post #1:
 ### 03/01/21: Finalizing our work 
 * During this meeting, we made sure to finalize most of our work on Github and make sure that everything was linked properly. We also proofread each other's work to make sure there were no grammatical errors within the text. 
 
+### 03/07/21: Beginning Staging Post #2
+* Our team came together to discuss Staging Post #2 and work together on our teamwork deliverable. We were able to edit our team charter to include more aspects from our team debrief completed during class. We also created a new deliverables chart to include important due dates and subtasks. 
