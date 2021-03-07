@@ -106,7 +106,6 @@ What’s the team’s biggest uncertainty about what’s happening in the class?
 
 ### SWOT Analysis:
 
-https://github.com/globalsportingevents/globalsportingevents/commit/2707eaaac3ed966be8d2d4063033b1396c709d78#diff-b250fe64c458901b858cab7bfdcc41f0ef6f60f9c1dd07e6d12075d25c1bf93f 
 
 
 
