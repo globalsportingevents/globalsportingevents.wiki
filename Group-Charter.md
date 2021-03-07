@@ -105,7 +105,7 @@ What’s the team’s biggest uncertainty about what’s happening in the class?
 * What will our final product look like?
 
 ### SWOT Analysis:
-
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.05.08%20PM.png)
 
 
 
