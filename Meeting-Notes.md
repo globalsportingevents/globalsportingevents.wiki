@@ -20,5 +20,7 @@ i.e. We can look into the kafala system; this potentially creates a clash betwee
 * Make sure to fully complete your designated tasks by the deadline, which is Tuesday before class. 
 * Also make sure to upload everything on canvas as well as the separate elevator pitch. 
 
-
- 
+### 03/07/21 5:00 PM (GMT+8) Meeting Notes:
+* Completed Teamwork Deliverable 
+* Brainstorm at least 1 well-developed approach for our Storyboard deliverable.
+* Set a date for next meeting (14 March, 5pm). 
