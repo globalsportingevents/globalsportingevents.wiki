@@ -3,4 +3,4 @@ Image from: [The Guardian](https://www.theguardian.com/football/2016/oct/10/fifa
 
 The upcoming 2022 Qatar World Cup is the culmination of Qatar's decades-long goal to host a sporting mega-event. However, behind the façade of the grand event lies a reality rife with human rights abuses.
  
-In this project, we zoom in on the issue of migrant worker abuse under the _kafala_ system in Qatar. Through creating an immersive experience, we hope our audience can gain a nuanced perspective on the controversy surrounding global sporting events.
+In this project, we examine on the issue of migrant worker abuse under the kafala system in Qatar. We aim to create an immersive experience targeted at foreign sports fans, who may not be fully aware of the human rights violations surrounding global sporting events. Through experiencing the different perspectives surrounding the conflict through VR, we hope that our audience can understand that hosting global sporting events may come at a greater cost to the people of the country than we initially imagined.
