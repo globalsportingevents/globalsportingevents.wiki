@@ -22,3 +22,6 @@ Staging Post #1:
 
 ### 03/14/21: Continuation on Staging Post #2 
 * During this meeting, our team set some main goals to complete. We first discussed each story board approach we came up with and outlined the main points that each member had to offer. We also tried to decide on which approaches best fit our initial purpose/aim for our project. From this meeting we decided that our group would focus on two main approaches for our story board: VR news site based and event-based with our target audience being foreign tourists/fans of football. 
+
+### 03/22/21: Finalizing our Story Board 
+* Our group members came together to share our edited story board approaches during this meeting. After going over each of our approaches, we tried to narrow it down to three main story boards. Out of those three story boards, we also worked on our competitive audit and chose one of our approaches. We also continued to work on providing insights on the feedback we had received previously. 
