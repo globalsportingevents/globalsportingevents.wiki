@@ -50,6 +50,8 @@ Two main approaches:
 * Approach 2 (Owen, Annie): Event-based approach: protagonist sits with the local employer/event organizer
 * Each approach will incorporate migrant worker, FIFA, foreign brands perspective
 
+### 03/22/21 10:00 AM (GMT+8) Meeting Notes:
+* Tuesday 1h session: Make sure to get most of the visuals done for the story boards. 
 
 
 
