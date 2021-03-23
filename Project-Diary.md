@@ -19,3 +19,6 @@ Staging Post #1:
 
 ### 03/07/21: Beginning Staging Post #2
 * Our team came together to discuss Staging Post #2 and work together on our teamwork deliverable. We were able to edit our team charter to include more aspects from our team debrief completed during class. We also created a new deliverables chart to include important due dates and subtasks. 
+
+### 03/14/21: Continuation on Staging Post #2 
+* During this meeting, our team set some main goals to complete. We first discussed each story board approach we came up with and outlined the main points that each member had to offer. We also tried to decide on which approaches best fit our initial purpose/aim for our project. From this meeting we decided that our group would focus on two main approaches for our story board: VR news site based and event-based with our target audience being foreign tourists/fans of football. 
