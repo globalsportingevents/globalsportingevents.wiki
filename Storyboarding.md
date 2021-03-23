@@ -1,7 +1,7 @@
 How to use the table (delete after we finish editing):
-<br /> for line breaks within a table cell  
-| - | insert >= 1 hyphen to denote column headers  
-| | to separate each cell
+"<br />" for line breaks within a table cell<br />
+"-" insert >= 1 hyphen to denote column headers<br />
+"| |" to separate each cell<br />
 The "|"s don't have to line up btw
 
 # Event Based
