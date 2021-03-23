@@ -24,3 +24,7 @@ i.e. We can look into the kafala system; this potentially creates a clash betwee
 * Completed Teamwork Deliverable 
 * Brainstorm at least 1 well-developed approach for our Storyboard deliverable.
 * Set a date for next meeting (14 March, 5pm). 
+
+### 03/14/21 5:00 PM (GMT+8) Meeting Notes:
+* Meng's Idea:
+** 
