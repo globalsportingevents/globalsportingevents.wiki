@@ -27,12 +27,10 @@ The "|"s don't have to line up btw
 | 6 | Meeting with general manager<br/><br/>**Frank:** Can I get my payment? I worked very hard every day this month.<br/>**Manager:** You haven’t paid your security deposit. Everyone who comes must pay it. I’ll use this month’s salary as the deposit.<br/>**Frank:** But I need to send money back to my family! And you also promised to give a food allowance! Where is that?<br/>**Manager:** We don’t have food allowances here. Now, if you don’t have anything else to say, go and stop bothering me.| link        |
 | 7 | Frank is finally paid on at the end of his third month in Doha, but only 830 Qatari riyals ($228). This was much less than promised in the contract. A few months later, Frank started having months where he wasn’t paid at all. There were about 13 other Kenyan workers who were in a similar situation. This was especially worrying because Frank’s father back in Kenya was hospitalized. He had to send back money for his medical bills. Frank decided to go on strike alongside his fellow workers.| link        |
 | 8 | Although the strike made the manager start paying their wages again, the manager was very displeased with Frank, because he was seen as the one who led the strike and caused trouble.| link        |
-| 9 | 5 months before Frank was due to return home as per his contract, he asked his employer to prepare the necessary paperwork.<br/><br/>Dialogue<br/>**Frank:** I want to go back to Kenya. I have my letter of resignation ready.<br/>**Manager:** Wait a bit, if there are fewer workers seeking to leave, I will send you back.<br/><br/>For many months, his employer said he would be allowed to go home the next month, but nothing happened. He thought that this might be because he led the strike, but there were many others like him. They had stopped work for 3 months but were still not able to leave the country.<br/>Finally, in order to get his passport back from his employers and receive tickets to leave the country, he agreed to demands by his employer to sign documents falsely confirming that he had received all wages due to him and that he had no further claim against the company.| link        |
+| 9 | 5 months before Frank was due to return home as per his contract, he asked his employer to prepare the necessary paperwork.<br/><br/>Dialogue<br/>**Frank:** I want to go back to Kenya. I have my letter of resignation ready.<br/>**Manager:** Wait a bit, if there are fewer workers seeking to leave, I will send you back.<br/><br/>For many months, his employer said he would be allowed to go home the next month, but nothing happened. He thought that this might be because he led the strike, but there were many others like him. They had stopped work for 3 months but were still not able to leave the country.<br/>Finally, in order to get his passport back from his employers and receive tickets to leave the country, he agreed to demands by his employer to sign documents falsely confirming that he had received all wages due to him and that he had no further claim against the company.| link |
+| 1 | Headline: Shocking story of a Kenyan migrant worker in Qatar<br/>_General Manager's perspective_<br/><br/>| link        |
+| 2 | Paragraph             | link        |
+| 3 | Paragraph             | link        |
+| 4 | Paragraph             | link        |
 | 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
-| 5 | Paragraph             | link        |
+| 6 | Paragraph             | link        |
