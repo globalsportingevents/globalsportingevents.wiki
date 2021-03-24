@@ -14,6 +14,7 @@ ____________________
 #### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
 #### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
 #### [Storyboarding](https://github.com/globalsportingevents/globalsportingevents/wiki/Storyboarding)
+#### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
 
 ***
 ### Collaboration
