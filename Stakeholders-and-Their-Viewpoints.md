@@ -10,5 +10,7 @@ The major stakeholders involved in the controversy are the migrant workers, the 
 
 **Government:** The government has a duty to promote the wellbeing of its people. One of the most effective ways to achieve this is to generate economic growth and sufficient job opportunities for the people. Proponents of the _kafala_ system believe that the system has generated economic growth in the country. However, the growth comes at the expense of migrant worker welfare. The government also has a vested interest in organizing global sporting events as they would gain better reputation and soft power, which gives them more leverage on the international stage
 
+However, how do the stakeholders and their perspectives interact with one another? This is discussed further in the next section.
+
 #### References
 Kumar, Ravi Prakash. “World Cup Balance Sheet: How Much Fifa Earns, and Spends on Prize Money.” Business Standard, Business-Standard, 8 June 2018, www.business-standard.com/article/sports/fifa-world-cup-2018-how-much-fifa-earns-and-spends-on-prize-money-118060801189_1.html. 
