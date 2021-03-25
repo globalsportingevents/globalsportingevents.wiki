@@ -62,3 +62,13 @@ https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=shari
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Construction%20Scene.jpg)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Dorm%20Scene.jpg)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/office%20scene.png)
+
+# Sources
+## Anecdotes from migrant workers
+https://www.hrw.org/report/2020/08/24/how-can-we-work-without-wages/salary-abuses-facing-migrant-workers-ahead-qatars
+https://www.bbc.com/news/world-middle-east-32822016
+https://www.bbc.com/news/world-middle-east-35931031
+https://www.hrw.org/report/2020/08/24/how-can-we-work-without-wages/salary-abuses-facing-migrant-workers-ahead-qatars
+
+## Interview with Qatar 2022 World Cup CEO
+https://www.youtube.com/watch?v=9ztl7sjYjKE
