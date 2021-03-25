@@ -7,7 +7,7 @@ The "|"s don't have to line up btw
 # Time Travel
 |No.| Description/Voiceover |   Visuals   |
 | - | --------------------- | ----------- |
-| 1 | Line 1<br />Line 2    | link        |
+| 1 | In the perspective of the father: Father (protagonist) and son enter the FIFA stadium, in awe of the vast crowd and stunning views that the stadium has to offer. Son says something along the lines of "Wow! Dad look at all those people!"   | Protagonist and son walking into the stadium looking around. Father takes a look at son and then looks around at the stadium, hearing the crowds scream.       |
 | 2 | Paragraph             | link        |
 
 # Event-based
