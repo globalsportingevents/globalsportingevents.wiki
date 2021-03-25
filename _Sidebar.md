@@ -23,6 +23,7 @@ ____________________
 #### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
 #### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
 #### [Teamwork](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork)
+#### [Feedback Incorporation](https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
 
 ***
 #### Product Handover Notes
