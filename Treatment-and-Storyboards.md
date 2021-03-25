@@ -58,3 +58,7 @@ https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=shari
 
 ## Storyboard
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/News%20Headlines%20SB%20-%20Scene%201.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Construction%20Scene-hot.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Construction%20Scene.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Dorm%20Scene.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/office%20scene.png)
