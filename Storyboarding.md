@@ -11,10 +11,7 @@ The "|"s don't have to line up btw
 | 2 | Paragraph             | link        |
 
 # Event-based
-|No.| Description/Voiceover |   Visuals   |
-| - | --------------------- | ----------- |
-| 1 | Line 1<br />Line 2    | link        |
-| 2 | Paragraph             | link        |
+https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=sharing
 
 # News Headline
 |No.| Description/Voiceover |   Visuals   |
