@@ -8,7 +8,7 @@ The "|"s don't have to line up btw
 |No.| Description/Voiceover |   Visuals   |
 | - | --------------------- | ----------- |
 | 1 | In the perspective of the father: Father (protagonist) and son enter the FIFA stadium, in awe of the vast crowd and stunning views that the stadium has to offer. Son says something along the lines of "Wow! Dad look at all those people!"   | Protagonist and son walking into the stadium looking around. Father takes a look at son and then looks around at the stadium, hearing the crowds scream.       |
-| 2 | Paragraph             | link        |
+| 2 | Protagonist and son find their seats within the crowd and watch the competing soccer teams enter the stadium: Portugal vs. Spain, supposedly the biggest match of the World Cup. (i.e. "Dad, look! It's Sergio Ramos and Ronaldo! Dad it's really them!"            | This should include a scene of the teams walking in; players waving to the fans in the stadium.       |
 
 # Event-based
 https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=sharing
