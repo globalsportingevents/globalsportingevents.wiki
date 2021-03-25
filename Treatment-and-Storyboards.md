@@ -14,12 +14,22 @@
 | 11 | The son calls out to the protagonist to come back to the seats. Protagonist starts to return while looking back at the worker, only to realize that he man is gone. |Protagonist should be walking back to his seat in the stadium, but there should also be a shot that includes the protagonist looking back to see the worker man.|
 | 12 | Protagonist sits down in his seat with his son. The son continues to cheer for the teams, unaware of his father's previous conversation. In the protag's perspective, the game should look darker in color (like a shadow over it) to symbolize the realization of what goes on behind the scenes of such large scale sporting events. |Scene should look darker in color (kind of like if there was a huge shadow or cloud blocking sunlight).|
 
-
-
-
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%201-3.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%204.JPG)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%206-7.JPG)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%207.JPG)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%208.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%209.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%2012.jpg)
 
 # Event-based
 https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=sharing
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%201.1-1.3.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%202.1-2.3.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%203.1-3.3.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%204.1-4.3.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%205.1.jpg)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%205.2.jpg)
 
 # News Headline
 |No.| Description/Voiceover |   Visuals   |
@@ -33,7 +43,7 @@ https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=shari
 | 7A| Frank is finally paid on at the end of his third month in Doha, but only 830 Qatari riyals ($228). This was much less than promised in the contract. A few months later, Frank started having months where he wasn’t paid at all. There were about 10 other Kenyan workers who were in a similar situation. This was especially worrying because Frank’s father back in Kenya was hospitalized. He had to send back money for his medical bills. Frank decided to go on strike alongside his fellow workers.|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_strike%20scene.png)|
 | 8A| Although the strike made the manager start paying their wages again, the manager was very displeased with Frank, because he was seen as the one who led the strike and caused trouble.|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_scene%208A.png)|
 | 9A| 5 months before Frank was due to return home as per his contract, he asked his employer to prepare the necessary paperwork.<br/><br/>Dialogue<br/>**Frank:** I want to go back to Kenya. I have my letter of resignation ready.<br/>**Manager:** Wait a bit, if there are fewer workers seeking to leave, I will send you back.<br/><br/>For many months, his employer said he would be allowed to go home the next month, but nothing happened. He thought that this might be because he led the strike, but there were many others like him. They had stopped work for 3 months but were still not able to leave the country.<br/>Finally, in order to get his passport back from his employers and receive tickets to leave the country, he agreed to demands by his employer to sign documents falsely confirming that he had received all wages due to him and that he had no further claim against the company.|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_Talking%20Scene.png)|
-| 2B| Headline: Shocking story of a Kenyan migrant worker in Qatar<br/>_General Manager's perspective_<br/><br/>I am the General Manger of a construction firm tasked with building a stadium for the Qatar 2022 World Cup.<br/><br/>There will be a new batch of incoming workers today. The recruitment fees for the workers are high, but that’s not something to worry about. I have outsourced the payment of recruitment fees to subcontractors and they will deal with it. This allows our company to cut costs and remain competitive. How else were we able to get to build the infrastructure for such a prestigious event?|B-roll of construction site![](https://files.structurae.net/files/photos/5228/doha-metro-msheireb-01-peri-300cmyk.jpg)|
+| 2B| Headline: Shocking story of a Kenyan migrant worker in Qatar<br/>_General Manager's perspective_<br/><br/>I am the General Manger of a construction firm tasked with building a stadium for the Qatar 2022 World Cup.<br/><br/>There will be a new batch of incoming workers today. The recruitment fees for the workers are high, but that’s not something to worry about. I have outsourced the payment of recruitment fees to subcontractors and they will deal with it. This allows our company to cut costs and remain competitive. How else were we able to get to build the infrastructure for such a prestigious event?|![](https://files.structurae.net/files/photos/5228/doha-metro-msheireb-01-peri-300cmyk.jpg)|
 | 3B| Dialogue with Frank (same as dialogue in Scene 3A from migrant worker's perspective)|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_Talking%20Scene.png)|
 | 4B| Monologue<br/>Confiscating passports and ID cards was the best way to keep the workers in line. We cannot have them leaving the country as and when they wish, especially when we don’t have nearly enough workers as it is.|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_thinking%20scene.png)|
 | 5B| The company was facing financial difficulties. The manager decided to withhold payment of the wages using the security deposit as an excuse.<br/>Dialogue with Frank (same as dialogue in Scene 6A from migrant worker's perspective)|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_Talking%20Scene.png)|
