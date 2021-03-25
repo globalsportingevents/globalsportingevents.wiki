@@ -1,4 +1,5 @@
 # Time Travel
+## Treatment
 |No.| Description/Voiceover |   Visuals   |
 | - | --------------------- | ----------- |
 | 1 | In the perspective of the father: Father (protagonist) and son enter the FIFA stadium, in awe of the vast crowd and stunning views that the stadium has to offer. Son says something along the lines of "Wow! Dad look at all those people!"   | Protagonist and son walking into the stadium looking around. Father takes a look at son and then looks around at the stadium, hearing the crowds scream. ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Long%20image%202021-03-20%2023.28.38.jpg) |
@@ -14,6 +15,7 @@
 | 11 | The son calls out to the protagonist to come back to the seats. Protagonist starts to return while looking back at the worker, only to realize that he man is gone. |Protagonist should be walking back to his seat in the stadium, but there should also be a shot that includes the protagonist looking back to see the worker man.|
 | 12 | Protagonist sits down in his seat with his son. The son continues to cheer for the teams, unaware of his father's previous conversation. In the protag's perspective, the game should look darker in color (like a shadow over it) to symbolize the realization of what goes on behind the scenes of such large scale sporting events. |Scene should look darker in color (kind of like if there was a huge shadow or cloud blocking sunlight).|
 
+## Storyboard
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%201-3.jpg)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%204.JPG)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%206-7.JPG)
@@ -23,7 +25,10 @@
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Annie%20Scene%2012.jpg)
 
 # Event-based
+## Treatment
 https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=sharing
+
+## Storyboard
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%201.1-1.3.jpg)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%202.1-2.3.jpg)
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%203.1-3.3.jpg)
@@ -32,6 +37,7 @@ https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=shari
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/360-sketches-draft/Owen%20Scene%205.2.jpg)
 
 # News Headline
+## Treatment
 |No.| Description/Voiceover |   Visuals   |
 | - | --------------------- | ----------- |
 | 1 | Visitor is presented with a screen to choose the news headline and perspective. | ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_scene1.png)|
@@ -49,3 +55,6 @@ https://drive.google.com/file/d/1CXCW4DAArcMLy6XMimAbFqgqfLaiB3Wl/view?usp=shari
 | 5B| The company was facing financial difficulties. The manager decided to withhold payment of the wages using the security deposit as an excuse.<br/>Dialogue with Frank (same as dialogue in Scene 6A from migrant worker's perspective)|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_Talking%20Scene.png)|
 | 6B| The workers have gone on strike. The manager berates them for not going for work.<br/><br/>The manager threatens to prevent them from leaving the country or not renewing their residency permits. They reach an agreement where the manager pays them the next month’s wages and they will go back to work in return.| ![](https://www.arabnews.com/sites/default/files/styles/n_670_395/public/2019/06/11/1618566-1903400043.jpg?itok=UJeySUel)|
 | 7B| The company was facing financial difficulties, but so many workers wanted to leave. What’s worse is that the construction firm has been placed on lists by the Ministries of Interior and Labor because they have failed to comply with the Labor Law or the Sponsorship Law regulations. This doesn’t allow them to recruit new workers. The manager knows he must prevent so many workers from leaving.<br/><br/>The manager tries his best to delay the paperwork for leaving the country so that the workers can work on new projects and raise new funds for the company.|![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Drawing_Talking%20Scene.png)|
+
+## Storyboard
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/News%20Headlines%20SB%20-%20Scene%201.jpg)
