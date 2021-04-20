@@ -1,6 +1,6 @@
 # SP1 Feedback
 
-| Feedback Suggested | How the suggestion was interpreted |
+| Feedback Suggested | How the suggestion was interpreted | 
 | -------------------| ---------------------------------- |
 | Regarding our research, our voice must supplement our overall story arc to make it more realistic.|We realized that the perspective we presented must be grounded in actual evidence rather than speculation. To do this, all members engaged in extensive research for the varying perspectives surrounding the issue (e.g. FIFA directors vs. sports fans). |
 | Our design process should also incorporate the historical foundation of kafala.| It was important that we incorporated essential aspects of the kafala system, as it was important in representing the Qatari values we were studying.|
