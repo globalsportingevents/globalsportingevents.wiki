@@ -53,6 +53,38 @@ Two main approaches:
 ### 03/22/21 10:00 AM (GMT+8) Meeting Notes:
 * Tuesday 1h session: Make sure to get most of the visuals done for the story boards. 
 
+### 04/11/2 4:30 PM (GMT+8) Meeting Notes: 
+Storyline Settings:
+* Setting 1: World Cup Stadium
+* Setting 2: Qatar getting bid
+* Setting 3: public outrage and negative press
+* Setting 4: Office of Qatar CEO
+* Setting 5: Meeting room (Actors: Qatar CEO, members of organizing committee, construction firm managers, activists, sponsors, etc.)
+* Setting 5a (Migrant Worker POV): Construction site
+* Setting 5b (Migrant Worker POV): Dormitory
+* Setting 5c (Migrant Worker POV): Manager office
+
+Tools for Prototype
+* Find 360 photos online
+* Add characters to them by hand
+
+### 04/14/21 12:20 AM (GMT+8) Meeting Notes:
+To-do
+1. Insert visuals into wireframe
+2. Find 360 photos, edit them
+3. Make video
+
+### 04/18/21 5:00 PM (GMT+8)
+To-do
+1. Annie: Teamwork and Feedback
+2. Meng: roadside, Office, interview room
+3. Sijia: 30s Trailer
+
+
+
+
+
+
 
 
 
