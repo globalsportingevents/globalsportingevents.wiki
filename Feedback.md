@@ -1,3 +1,5 @@
+# SP1 Feedback
+
 | Feedback Suggested | How the suggestion was interpreted |
 | -------------------| ---------------------------------- |
 | Regarding our research, our voice must supplement our overall story arc to make it more realistic.|We realized that the perspective we presented must be grounded in actual evidence rather than speculation. To do this, all members engaged in extensive research for the varying perspectives surrounding the issue (e.g. FIFA directors vs. sports fans). |
@@ -10,6 +12,10 @@
 | Our design process should incorporate the historical foundations of the kafala system as well. | We knew that this would be important for the authenticity of our story. A few of our members took some time to research more about the kafala system to incorporate into our story. |
 
 
+# SP2 Feedback
 
+| Feedback Suggested | How the suggestion was interpreted |
+| -------------------| ---------------------------------- |
+| We did a good job in stating the changes that we made for our project, comparing SP1 and SP2. However, we should include a bit more detail on a couple categories and just in general.|
 
 
