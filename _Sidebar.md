@@ -22,7 +22,7 @@ ____________________
 #### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
 #### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
 #### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
-#### [Teamwork (SP2)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork)
+#### [Teamwork (SP2)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP2))
 #### [Feedback Incorporation](https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
 
 ***
