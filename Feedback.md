@@ -16,6 +16,13 @@
 
 | Feedback Suggested | How the suggestion was interpreted |
 | -------------------| ---------------------------------- |
-| We did a good job in stating the changes that we made for our project, comparing SP1 and SP2. However, we should include a bit more detail on a couple categories and just in general.|
+| We did a good job in stating the changes that we made for our project, comparing SP1 and SP2. However, we should include a bit more detail on a couple categories and just in general.| In order to create the most detailed storyboard, our team incorporated aspects of all 3 boards we had made. We also chose several different settings and included visuals. |
+| Make sure to keep a poised head and not be too biased in your exposition of what is going on, given that the World Cup is a rather political operation. | We made sure to include both viewpoints from a migrant worker as well as an event organizer (CEO) for the World Cup. This way we can show the audience the overall behind-the-scenes action rather than having a biased experience. |
+|Some story boards weren’t the easiest to read, so make sure to make them clear and concise. |Our team made sure to edit our wireframe to be clear and to the point so that our viewer wouldn’t be confused on what was happening. |
+| Keep your options open regarding adding different first-person accounts/testimonies or reports within your storyboard. |In order to include some real life examples, we did some more research to find an anecdote/news article that was similar to the story we wanted to show through our experience. |
+| Remember that there is no B-roll in VR because everything will be in the perspective of the viewer. You have to consider the navigation in your project experience (i.e. how the character will move).| When we were working on our wireframe, we tried to include this aspect as much as possible. We wrote what direction the viewer would be looking and what they would be seeing in detail as well. |
+| Make sure that the storyboards have accurate/reasonable information. | Regarding certain details, we decided to edit or remove things that didn’t quite add up in regards to accuracy. |
+
+
 
 
