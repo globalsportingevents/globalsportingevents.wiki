@@ -25,3 +25,12 @@ Staging Post #1:
 
 ### 03/22/21: Finalizing our Story Board 
 * Our group members came together to share our edited story board approaches during this meeting. After going over each of our approaches, we tried to narrow it down to three main story boards. Out of those three story boards, we also worked on our competitive audit and chose one of our approaches. We also continued to work on providing insights on the feedback we had received previously. 
+
+### 04/11/21: Beginning works of SP3 
+* During this meeting, we decided to set up major deadlines for when each deliverable for SP3 would be finished. This way, we can keep track of what we need to complete as well as manage our time wisely. We also decided to discuss the different approaches we were going to take to finalize our storyline. We made a list of the final storyline settings and tried looking for tools for our prototype. 
+
+### 04/14/21: Continuation on SP3
+* Our group continued to work on SP3, specifically the competitive audit and our wireframe. We took the working block we were given during class time do complete these two modules. We split up the work to complete the wireframe. For the competitive audit, we decided to add on to our original one that we had written, and we decided to include what elements we strategically selected for our storyboard. 
+
+### 04/18/21: Continuation on SP3 pt.2
+* We had another separate meeting outside of class to work on adding the finishing touches to our wireframe (e.g. inserting visuals). We also decided to divide up the work evenly so that we could finish all the deliverables hopefully before the due date. This would give us enough time to proofread and edit if necessary. 
