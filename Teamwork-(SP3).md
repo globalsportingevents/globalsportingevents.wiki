@@ -4,8 +4,8 @@
 Our team's objective is to work efficiently and creatively together. We want to execute this project well so that we create something that we are all proud of and happy to present. 
 
 ### Deliverables and Deadlines:
-![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-03-07%20at%206.36.52%20PM.png)
-* Please refer to the Project Diary for our specific roles and external meetings. 
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-04-20%20at%203.21.02%20PM.png)
+* Please refer to the Project Diary/Meeting Minutes for our specific roles and external meetings. 
 
 ### Reporting Plan/ Trouble-Shooting Guidelines:
 What are your expectations for attendance and timeliness to team meetings?  
