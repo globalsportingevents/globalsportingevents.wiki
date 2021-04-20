@@ -42,7 +42,7 @@ How will you resolve conflicts in your team?
 * We will also be referencing the canvas site for any upcoming assignments for our project, as well as to view rubrics. 
 * Our Github repository will also be useful because we will have to continuously edit and add new information. 
  
-### Team Debrief:
+### Team Debrief for Staging Post #1:
 #### What went well? (keep doing)
 Where is there agreement on what went well? 
 * We communicated well as a team. 
