@@ -14,7 +14,7 @@
 
 # SP2 Feedback
 
-| Feedback Suggested | How the suggestion was interpreted |
+| Feedback Suggested | How the suggestion was interpreted | 
 | -------------------| ---------------------------------- |
 | We did a good job in stating the changes that we made for our project, comparing SP1 and SP2. However, we should include a bit more detail on a couple categories and just in general.| In order to create the most detailed storyboard, our team incorporated aspects of all 3 boards we had made. We also chose several different settings and included visuals. |
 | Make sure to keep a poised head and not be too biased in your exposition of what is going on, given that the World Cup is a rather political operation. | We made sure to include both viewpoints from a migrant worker as well as an event organizer (CEO) for the World Cup. This way we can show the audience the overall behind-the-scenes action rather than having a biased experience. |
