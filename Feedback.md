@@ -1,4 +1,4 @@
-# SP1 Feedback
+# SP1 Feedback used for SP2
 
 | Feedback Suggested | How the suggestion was interpreted | 
 | -------------------| ---------------------------------- |
@@ -12,7 +12,7 @@
 | Our design process should incorporate the historical foundations of the kafala system as well. | We knew that this would be important for the authenticity of our story. A few of our members took some time to research more about the kafala system to incorporate into our story. |
 
 
-# SP2 Feedback
+# SP2 Feedback used for SP3
 
 | Feedback Suggested | How the suggestion was interpreted | 
 | -------------------| ---------------------------------- |
