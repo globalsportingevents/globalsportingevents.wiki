@@ -16,7 +16,7 @@ ____________________
 #### [Treatment and Storyboards](https://github.com/globalsportingevents/globalsportingevents/wiki/Treatment-and-Storyboards)
 #### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
 #### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
-#### [Prototype](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype)
+#### [Prototype and Trailer](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype-and-Trailer)
 
 ***
 ### Collaboration
