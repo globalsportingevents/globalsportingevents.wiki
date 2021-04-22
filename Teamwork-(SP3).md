@@ -89,6 +89,11 @@ What advice would the team give itself to avoid this problem for repeating in st
 What would the team do again? What steps does the team need to take to help make this happen with staging post #3?
 * We will continue to meet frequently and set meeting agendas for each meeting. We will also make another calendar of deadlines for SP3, to keep us on track.
 
+### Team Charter and Evaluation Criteria 
+* Attendance and engagement at meetings
+* clear communication
+* meeting of deadlines
+
 #### SWOT Analysis:
 ![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Screen%20Shot%202021-04-20%20at%203.24.12%20PM.png)
 
