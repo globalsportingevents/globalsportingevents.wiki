@@ -77,7 +77,7 @@ To-do
 ### 04/18/21 5:00 PM (GMT+8)
 To-do
 1. Annie: Teamwork and Feedback
-2. Meng: roadside, Office, interview room
+2. Meng: Sourcing for photos
 3. Sijia: 30s Trailer
 
 
