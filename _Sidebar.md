@@ -29,5 +29,3 @@ ____________________
 #### [Teamwork (SP4)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP4))
 #### [Feedback Incorporation](https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
 
-***
-#### Product Handover Notes
