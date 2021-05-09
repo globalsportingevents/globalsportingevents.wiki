@@ -1,6 +1,6 @@
 ###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki/Introduction)
 ____________________
-### Sport and Culture
+### Sport and Culture Researching
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
 #### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
 #### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
