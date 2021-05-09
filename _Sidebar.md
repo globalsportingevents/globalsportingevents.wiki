@@ -4,10 +4,7 @@ ____________________
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
 #### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
 #### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
-
-
-***
-### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
+#### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
 
 ***
 ### Storytelling
