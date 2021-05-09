@@ -80,6 +80,27 @@ To-do
 2. Meng: Sourcing for photos
 3. Sijia: 30s Trailer
 
+### 04/20/21 4:30 PM (GMT+8) 
+Agenda:
+1. Discuss our Prototype and trailer 
+2. Migrate items into Github. 
+
+### 04/30/21 12:20-1:40 AM (GMT+8) 
+* Make sure to complete our script for presentation.
+a. Annie: Section 2 script 
+b. Owen: Section 3 script 
+c. Meng: Section 4 script 
+d: Sijia: Presentation of information on the slides 
+
+### 05/02/21 5:00 PM (GMT+8) 
+1. Finish slides (45 minutes)
+2. Rehearse presentation (30 minutes)
+* We will probably rehearse the presentation next meeting. 
+
+### 05/03/21 5:00 - 6:00 PM (GMT+8) 
+* Finish editing our script today. 
+a. Split parts and rehearse presentation (make sure to time ourselves!) 
+
 
 
 
