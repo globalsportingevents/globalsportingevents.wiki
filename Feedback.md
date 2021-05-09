@@ -23,6 +23,21 @@
 | Remember that there is no B-roll in VR because everything will be in the perspective of the viewer. You have to consider the navigation in your project experience (i.e. how the character will move).| When we were working on our wireframe, we tried to include this aspect as much as possible. We wrote what direction the viewer would be looking and what they would be seeing in detail as well. |
 | Make sure that the storyboards have accurate/reasonable information. | Regarding certain details, we decided to edit or remove things that didn’t quite add up in regards to accuracy. |
 
+# SP3 Feedback used for SP4
+| Feedback Suggested | How the suggestion was interpreted | 
+| -------------------| ---------------------------------- |
+| Our approach for SP3 was good, but Stephan suggested that we involve the wearer more, especially in the moments of tension that are dotted throughout. It could be better to translate our danger, anxiety, and drama into our experience. | We decided that we would convey this sense of danger/anxiety by maybe adding some type of background music that would translate this for our audience.| 
+| We should be careful with our expanded storyboard panels. We need to remember that the image will basically be wrapped around us, and some of the ones we have currently would not work this way. | For this part, we made sure to search for inspiration with real 360° images like our stadium, conference room, and construction areas. This way, when we created our experience we could create images that would fit into the screen. | 
+| We need to make sure to include more of our decision-making process throughout our meeting notes so it doesn’t feel so generic. | Since our meeting notes document didn’t quite show who did what and how we allocated work, we decided to include those aspects into our project diary. We talked about who was assigned which section of each deliverable.| 
+| The trailer doesn’t quite tell the story of your project according to the guidelines on canvas. We should discuss more and look at our meeting notes for inspiration. | We decided to include more of our project process into our trailer to match the guidelines on canvas. | 
+| From our mock presentation, we received feedback to include a more specific call to action, whether that be raising awareness or encouraging participation in fundraisers or NGOs for migrant workers. | For our call to action, we decided to stick with raising awareness for our specific issue. We also thought about maybe including some information about different NGOs that people support into our presentation.| 
+| We should include notes for transitions between scenes. There is no cross-dissolve in VR, so we should make sure the scenes flow smoothly without any abrupt/confusing changes. | To create specific transitions between scenes, we included some hints in our script that would notify our viewer that we would move to another location. For example, when transitioning from the stadium to the conference room, the side character (Alex) would mention something about how his family is an event organizer for the World Cup, which would then bring the viewer to the conference room scene. |
+
+
+
+
+
+
 
 
 
