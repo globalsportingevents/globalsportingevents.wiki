@@ -8,12 +8,15 @@ ____________________
 
 ***
 ### Storytelling
-#### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
-#### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
-#### [Treatment and Storyboards](https://github.com/globalsportingevents/globalsportingevents/wiki/Treatment-and-Storyboards)
-#### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
-#### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
-#### [Prototype and Trailer](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype-and-Trailer)
+#### Brainstorming
+##### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
+##### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
+#### Framing the Final product
+##### [Treatment and Storyboards](https://github.com/globalsportingevents/globalsportingevents/wiki/Treatment-and-Storyboards)
+##### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
+#### Finishing the Design
+##### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
+##### [Prototype and Trailer](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype-and-Trailer)
 
 ***
 ### Collaboration
