@@ -34,3 +34,15 @@ Staging Post #1:
 
 ### 04/18/21: Continuation on SP3 pt.2
 * We had another separate meeting outside of class to work on adding the finishing touches to our wireframe (e.g. inserting visuals). We also decided to divide up the work evenly so that we could finish all the deliverables hopefully before the due date. This would give us enough time to proofread and edit if necessary. 
+
+### 04/20/21: Finalizing SP3 
+* Our team met at another zoom meeting to finalize our prototype and trailer. Meng had worked on our prototype and trailer editing, so she was able to send those to the team for extra feedback and comments. We, as a team also worked on migrating all of our deliverables to our Github site. Annie worked on the teamwork and feedback deliverables while other members worked as a group to move everything. 
+
+### 04/30/21: Preparing for our mock presentation (SP4)
+* Since our presentations with our guest viewers were coming up, our team found it most important to work on that first before the other SP4 deliverables. Our group decided to make a basic script for the presentation so that we could get a sense of what we would be talking about. We wrote the overview section together. Annie wrote the purpose section, Owen wrote the insights section, Meng wrote the final section, and Sijia worked on uploading VR images and other details. 
+
+### 05/02/21: Reviewing our presentation
+* For this meeting, we made sure to finalize and edit our presentation for the mock on the upcoming Tuesday. We added some more images and information about our experience, specifically. Our team also spent some time rehearsing our presentation by timing ourselves to make sure we weren't too under or over. 
+
+### 05/03/21: Finalizing our presentation 
+* During this meeting, our group edited our script to include more information in the insights section. Since that section was supposed to be the longest (based on our template), we decided that we should add more details into it. We split the presentation accordingly: Owen would do section 1, Annie would do section 2, Meng would do section 3, and Sijia would do the concluding section. 
