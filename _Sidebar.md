@@ -22,7 +22,7 @@ ____________________
 ##### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
 
 ***
-### Collaboration
+### Material Archives
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
 #### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
 #### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
