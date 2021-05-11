@@ -1,4 +1,4 @@
-###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki/Introduction)
+###  Introduction
 #### [Current Issue](https://github.com/globalsportingevents/globalsportingevents/wiki/Current-Issue)
 #### Team Biography
 ____________________
