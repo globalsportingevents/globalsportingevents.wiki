@@ -1,4 +1,4 @@
-### [Behind The Flashlights](https://github.com/globalsportingevents/globalsportingevents/wiki/Behind-the-Flashlights)
+### [Behind The Flashlights](https://github.com/globalsportingevents/globalsportingevents/wiki)
 
 ***
 ###  Introduction
