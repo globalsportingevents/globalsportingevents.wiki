@@ -22,7 +22,7 @@
 ##### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
 #### Finishing the Design
 ##### [Prototype](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype)
-#### [Wireframe and Storyboards](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
+##### [Wireframe and Storyboards](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
 
 *** 
 ### Team Statement
