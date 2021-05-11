@@ -6,3 +6,7 @@ I, a student from Shanghai, China, majors in Statistics and Economics. Coming to
 
 ## Sijia Fan
 I contributed to the final VR experiences mainly by designing the drawings. I conceptualized the original story of the migrant worker being mistreated in Qatar and drew several concept arts for the story. I also contributed to the storyboards by drawing the wireframes for all the story scenes to give our audience a glance at our VR experience and help them better understand the stories. I contributed to the prototype and trailer by editing the 360 photos which could be used in the VR settings. During the final phase, I wrote the story development part to reflect the audience feedback we received and how we incorporated the feedback with our final project.
+
+## Annie Nam
+I worked a lot on our main Github site, specifically our meeting notes and project diary. For our staging posts, I usually completed the Teamwork and Feedback deliverables and shared them with the team for any further revisions/comments. I also created one of our potential storyboards, and then incorporated some of that into our final one. I think my contribution on this part has made significant impacts on our final product. For the final staging post, I completed our experience statement, teamwork, and feedback deliverables, and I think that helped us come out with a great product. Overall, I feel that my suggestions benefited our team, and with the help of the other members, we were able to incorporate everything together to make a great experience for our audience. 
+
