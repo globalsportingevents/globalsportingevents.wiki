@@ -10,9 +10,15 @@ The trailer part also receives feedback from the audience. Some audiences like t
 
 In the activity, our group designed four personas for more audience testimonials and feedback.
 Personas: 
-Manuel, 47, California, Software EngineerAustin, 21, African American, Boston, university student
+
+Manuel, 47, California, Software Engineer
+
+Austin, 21, African American, Boston, university student
+
 David, 60, Barcelona, Author
+
 Linda, 18, Shanghai, high school student & swimming athlete
+
 For these personas who are interested in sports, our VR experience provided them with a new perspective about the human rights issues in Qatar. Thus, we understand that our targeted audience would be sports fans all over the world since it would be easy for the sports fans to get interested in news related to sports and the stories behind the sports events like the construction of stadiums in our story. Many of them would understand that 
 
 However, to most of them, the urgency of the issue might not be clear. Thus, it could be better to translate our danger, anxiety, and drama into our experience. We decided that we would convey this sense of danger/anxiety by adding some type of background music that would translate this for our audience. This could also make it easier for these personas and, of course, our targeted audience to understand our story.
