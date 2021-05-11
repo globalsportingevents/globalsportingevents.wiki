@@ -28,7 +28,8 @@
 #### [Experience Statement](https://github.com/globalsportingevents/globalsportingevents/wiki/Experience-Statement)
 
 ***
-### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
+### Team Biography
+#### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
 
 
 ***
