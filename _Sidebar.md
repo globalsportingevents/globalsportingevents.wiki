@@ -1,4 +1,6 @@
 ###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki/Introduction)
+#### Current Issue
+#### Team Biography
 ____________________
 ### Sport and Culture Researching
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
