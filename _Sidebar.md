@@ -1,4 +1,6 @@
-### [Behind The Flashlights]
+### [Behind The Flashlights](https://github.com/globalsportingevents/globalsportingevents/wiki/Behind-the-Flashlights)
+
+***
 ###  Introduction
 #### [Current Issue](https://github.com/globalsportingevents/globalsportingevents/wiki/Current-Issue)
 #### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
