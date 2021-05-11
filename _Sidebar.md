@@ -34,16 +34,18 @@
 
 ***
 ### Material Archive
-#### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
-#### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
-#### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
-#### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
-#### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
-#### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
-#### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
-#### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
-#### [Teamwork (SP2)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP2))
-#### [Teamwork (SP3)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP3))
-#### [Teamwork (SP4)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP4))
-#### [Feedback Incorporation](https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
+#### Background researching
+##### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
+##### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
+##### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
+##### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
+#### Collaboration
+##### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
+##### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
+##### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
+##### [Elevator Pitch](https://github.com/globalsportingevents/globalsportingevents/wiki/Elevator-Pitch)
+##### [Teamwork (SP2)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP2))
+##### [Teamwork (SP3)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP3))
+##### [Teamwork (SP4)](https://github.com/globalsportingevents/globalsportingevents/wiki/Teamwork-(SP4))
+##### [Feedback Incorporation](https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
 
