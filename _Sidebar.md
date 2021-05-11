@@ -19,6 +19,7 @@ ____________________
 #### Finishing the Design
 ##### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
 ##### [Prototype and Trailer](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype-and-Trailer)
+##### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
 
 ***
 ### Collaboration
