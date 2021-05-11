@@ -11,7 +11,7 @@ The trailer part also received some feedback from the audience. Some audiences l
 
 ## Developing our Personas
 In the activity, our group designed four personas for more audience testimonials and feedback.
-Personas: 
+Personas: (more detailed information attached below)
 
 Manuel, 47, Male, California, Software Engineer
 
@@ -24,3 +24,8 @@ Linda, 18, Female, Shanghai, high school student & swimming athlete
 These personas reflect individuals who are interested in sports, and we believed that our VR experience will provide them with a new perspective about the human rights issues in Qatar surrounding their World Cup. Thus, we set our target audience to include sports fans all around the world since several sports fans are interested in sports-related news as well as certain stories behind their favorite sporting events. Since the media portrays a sugar-coated version of issues like stadium construction and event organization, we wanted to shed a light on the realities of such instances for our sports fans in hopes that they would help support the cause.  
 
 Moreover, to most fans out there the urgency of the issue isn't so clear. Thus, it would be beneficial to translate this feeling of danger, anxiety, and drama into our experience. We decided that we would convey these emotions by adding some type of ominous background music that would translate this to our audience directly. This would make it easier for our personas and, of course, our target audience to fully engage in and understand our story.
+
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Manuel%20Persona.png)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Austin%20Persona.png)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/David%20Persona.png)
+![](https://github.com/globalsportingevents/globalsportingevents/blob/gh-pages/Linda%20Persona.png)
