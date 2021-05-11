@@ -18,7 +18,7 @@ ____________________
 ##### [Competitive Audit](https://github.com/globalsportingevents/globalsportingevents/wiki/Competitive-Audit)
 #### Finishing the Design
 ##### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
-##### [Prototype and Trailer](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype-and-Trailer)
+##### [Prototype](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype)
 ##### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
 
 ***
