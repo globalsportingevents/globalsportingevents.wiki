@@ -9,7 +9,7 @@ ____________________
 #### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
 
 ***
-### Storytelling
+### Story Development
 #### Brainstorming
 ##### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
 ##### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
@@ -21,6 +21,9 @@ ____________________
 ##### [Prototype](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype)
 ##### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
 
+*** 
+### Team Statement
+#### [Experience Statement]((https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
 ***
 ### Material Archives
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
