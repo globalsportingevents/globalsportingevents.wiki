@@ -3,7 +3,6 @@
 ***
 ###  Introduction
 #### [Current Issue](https://github.com/globalsportingevents/globalsportingevents/wiki/Current-Issue)
-#### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
 
 
 
@@ -27,6 +26,11 @@
 *** 
 ### Team Statement
 #### [Experience Statement](https://github.com/globalsportingevents/globalsportingevents/wiki/Experience-Statement)
+
+***
+### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
+
+
 ***
 ### Material Archive
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
