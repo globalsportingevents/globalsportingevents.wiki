@@ -13,6 +13,7 @@ ____________________
 
 ***
 ### Story Development
+#### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
 #### Brainstorming
 ##### [Ideation](https://github.com/globalsportingevents/globalsportingevents/wiki/Ideation)
 ##### [Pre-visualizations and Prototypes](https://github.com/globalsportingevents/globalsportingevents/wiki/Pre-visualisations-and-Prototypes)
@@ -22,7 +23,7 @@ ____________________
 #### Finishing the Design
 ##### [Wireframe](https://github.com/globalsportingevents/globalsportingevents/wiki/Wireframe)
 ##### [Prototype](https://github.com/globalsportingevents/globalsportingevents/wiki/Prototype)
-##### [Story Development](https://github.com/globalsportingevents/globalsportingevents/wiki/Story-Development)
+
 
 *** 
 ### Team Statement
