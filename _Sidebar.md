@@ -4,12 +4,8 @@
 ###  Introduction
 #### [Current Issue](https://github.com/globalsportingevents/globalsportingevents/wiki/Current-Issue)
 #### [Team Biography](https://github.com/globalsportingevents/globalsportingevents/wiki/Team-Biography)
-____________________
-### Sport and Culture Researching
-#### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
-#### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
-#### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
-#### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
+
+
 
 ***
 ### Story Development
@@ -32,6 +28,10 @@ ____________________
 #### [Experience Statement](https://github.com/globalsportingevents/globalsportingevents/wiki/Experience-Statement)
 ***
 ### Material Archives
+#### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
+#### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
+#### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
+#### [Perspective Taking](https://github.com/globalsportingevents/globalsportingevents/wiki/Perspective-Taking)
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
 #### [Meeting Notes](https://github.com/globalsportingevents/globalsportingevents/wiki/Meeting-Notes)
 #### [Group Charter](https://github.com/globalsportingevents/globalsportingevents/wiki/Group-Charter)
