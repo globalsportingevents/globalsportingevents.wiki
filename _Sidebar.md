@@ -28,7 +28,7 @@
 ### Team Statement
 #### [Experience Statement](https://github.com/globalsportingevents/globalsportingevents/wiki/Experience-Statement)
 ***
-### Material Archives
+### Material Archive
 #### [Overview](https://github.com/globalsportingevents/globalsportingevents/wiki/Overview)
 #### [The Cultural Aspect](https://github.com/globalsportingevents/globalsportingevents/wiki/The-Cultural-Aspect)
 #### [Stakeholders and Their Viewpoints](https://github.com/globalsportingevents/globalsportingevents/wiki/Stakeholders-and-Their-Viewpoints)
