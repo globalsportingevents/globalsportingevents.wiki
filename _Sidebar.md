@@ -1,5 +1,5 @@
 ###  [Introduction](https://github.com/globalsportingevents/globalsportingevents/wiki/Introduction)
-#### Current Issue
+#### [Current Issue](https://github.com/globalsportingevents/globalsportingevents/wiki/Current-Issue)
 #### Team Biography
 ____________________
 ### Sport and Culture Researching
