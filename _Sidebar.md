@@ -23,7 +23,7 @@ ____________________
 
 *** 
 ### Team Statement
-#### [Experience Statement]((https://github.com/globalsportingevents/globalsportingevents/wiki/Feedback)
+#### [Experience Statement](https://github.com/globalsportingevents/globalsportingevents/wiki/Experience-Statement)
 ***
 ### Material Archives
 #### [Project Diary](https://github.com/globalsportingevents/globalsportingevents/wiki/Project-Diary)
